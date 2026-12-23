@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1188 840" role="img" lang="es-AR"><title>Comparación de dos espaldas de remera. Estudio conceptual.</title>
+<rect width="1188" height="840" fill="#fff"/>
+<path stroke="#555" d="M594 18v18m0 768v18"/>
+<g fill="#171714" font-family="Arial, Helvetica, sans-serif">
+<g transform="translate(0 0)">
+<text x="51" y="69" font-size="18" font-weight="700">VERUM    /    EN PROCESO</text>
+<text x="411" y="69" font-size="16" font-weight="400">CONCEPTO</text>
+<path stroke="#484840" d="M51 87H543"/>
+<text x="51" y="154" font-size="46" font-weight="700">El escalón</text>
+<g transform="translate(57 166) scale(1.5)"><path d="M125 30Q160 44 195 30L257 49L310 131L254 161L236 133L239 286Q160 291 81 286L84 133L66 161L10 131L63 49Z" stroke="#363633" stroke-width="1.6" fill="#f6f4e9"/><clipPath id="s00"><path d="M125 30Q160 44 195 30L257 49Q236 92 236 133L239 286H81L84 133Q84 92 63 49Z"/></clipPath><g clip-path="url(#s00)"><path d="M59 95H174V122H201V95H261V0H10Z" fill="#202127"/><path d="M59 95H174V122H201V95H261" stroke="#777671" fill="none" stroke-width="1.2"/><path d="M59 95H174V122H201V95H261" transform="translate(0 3)" stroke-dasharray="2 2" stroke="#777671" fill="none" stroke-width=".8"/></g><path d="M63 49Q84 92 84 133M257 49Q236 92 236 133M81 276Q160 281 239 276M17 121L72 151M303 121L248 151" stroke="#868680" fill="none" stroke-width="1.2"/><path d="M116 33Q160 58 204 33L195 30Q160 44 125 30Z" fill="#f6f4e9" stroke="#888781" stroke-width="1"/></g>
+<path stroke="#484840" d="M51 645H543"/>
+<text x="51" y="690" font-size="26" font-weight="700">B    /    Canesú escalonado</text>
+<text x="51" y="734" font-size="21" font-weight="400">¿Cuál te pondrías mañana? ¿Por qué?</text>
+<text x="51" y="783" font-size="17" font-weight="400">Dibujo de estudio. Falta probar la prenda.</text>
+</g>
+<g transform="translate(594 0)">
+<text x="51" y="69" font-size="18" font-weight="700">VERUM    /    EN PROCESO</text>
+<text x="411" y="69" font-size="16" font-weight="400">CONCEPTO</text>
+<path stroke="#484840" d="M51 87H543"/>
+<text x="51" y="154" font-size="46" font-weight="700">La segunda prueba</text>
+<g transform="translate(57 166) scale(1.5)"><path d="M125 30Q160 44 195 30L257 49L310 131L254 161L236 133L239 286Q160 291 81 286L84 133L66 161L10 131L63 49Z" stroke="#363633" stroke-width="1.6" fill="#f6f4e9"/><clipPath id="straight"><path d="M125 30Q160 44 195 30L257 49Q236 92 236 133L239 286H81L84 133Q84 92 63 49Z"/></clipPath><g clip-path="url(#straight)"><path d="M59 95H261V0H10Z" fill="#202127"/><path d="M59 95H261" stroke="#777671" fill="none" stroke-width="1.2"/><path d="M59 95H261" transform="translate(0 3)" stroke-dasharray="2 2" stroke="#777671" fill="none" stroke-width=".8"/></g><path d="M63 49Q84 92 84 133M257 49Q236 92 236 133M81 276Q160 281 239 276M17 121L72 151M303 121L248 151" stroke="#868680" fill="none" stroke-width="1.2"/><path d="M116 33Q160 58 204 33L195 30Q160 44 125 30Z" fill="#f6f4e9" stroke="#888781" stroke-width="1"/></g>
+<path stroke="#484840" d="M51 645H543"/>
+<text x="51" y="690" font-size="26" font-weight="700">A    /    Canesú recto</text>
+<text x="51" y="734" font-size="21" font-weight="400">Dá vuelta la hoja. ¿Qué cambia?</text>
+<text x="51" y="783" font-size="17" font-weight="400">Dibujo de estudio. Falta probar la prenda.</text>
+</g>
+</g></svg>
