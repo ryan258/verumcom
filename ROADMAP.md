@@ -66,7 +66,8 @@ This document tracks implementation and possible next steps. Completed items des
 - [x] Developed `scripts/verify_review.py` for focused regression checks of lookbook, social cards, and contact states.
 - [x] Generated localized 1200 × 630 Open Graph share cards via `scripts/render_social_cards.py`.
 - [x] Integrated automated verification into isolated temporary preview environments.
-- [x] Configured GitNexus code intelligence knowledge graph and blast-radius tracking.
+- [x] Configured GitNexus code intelligence knowledge graph and blast-radius tracking (re-indexed 23 December 2026: 662 symbols, 857 relationships, 0 execution flows).
+- [x] Completed internal Buenos Aires strategy desk-research package (`docs/strategy/`) with bilingual decision brief, *El Escalón* visual proposal, blind comparison sheets, cost stress tests, and unsent field drafts (no external commitments, samples, partners, or launch dates implied).
 - [x] Established complete Argentine Spanish (`.es-AR.md`) and English documentation suite parity with bidirectional cross-linking.
 
 ---

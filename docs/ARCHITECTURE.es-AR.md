@@ -123,5 +123,6 @@ La documentación del proyecto mantiene paridad entre español argentino (`es-AR
 - **Índice central:** [`docs/README.es-AR.md`](README.es-AR.md) reúne todos los documentos operativos y de consulta.
 - **Pares de idioma:** Cada guía técnica de la raíz y de `docs/` cuenta con su contraparte `.es-AR.md` y enlaces de navegación en el encabezado.
 - **Copias de consulta:** Las instrucciones de trabajo (`AGENT-INSTRUCTIONS.es-AR.md`, `ARCHETYPES.es-AR.md`, `PROMPTS.es-AR.md`, `project-description.es-AR.md`) ofrecen lectura local conservando identificadores técnicos, claves de configuración y los prompts originales.
+- **Paquete de estrategia:** La investigación interna para Buenos Aires, el resumen para decidir y las láminas de prueba viven en [`docs/strategy/`](strategy/README.es-AR.md), fuera de `content/` de Hugo.
 - **Independencia del árbol de contenido:** Los archivos de documentación quedan fuera de `content/` de Hugo, evitando la creación involuntaria de páginas públicas.
 

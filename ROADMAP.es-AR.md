@@ -55,7 +55,8 @@ Este documento registra la implementación y los posibles próximos pasos. Los e
 - [x] `scripts/verify_review.py`: regresiones enfocadas en lookbook, imágenes sociales y estados de contacto.
 - [x] Generación de tarjetas de 1200 × 630 mediante `scripts/render_social_cards.py`.
 - [x] Verificación en destinos temporales aislados.
-- [x] Índice GitNexus y consultas de impacto, con sus límites documentados.
+- [x] Índice GitNexus y consultas de impacto, con sus límites documentados (reindexado el 23 de diciembre de 2026: 662 símbolos, 857 relaciones, 0 flujos de ejecución).
+- [x] Paquete interno de investigación y estrategia para Buenos Aires (`docs/strategy/`), con resumen bilingüe para decidir, propuesta visual *El Escalón*, láminas de comparación a ciegas, escenarios de costos y borradores de campo sin enviar (no implica compromisos externos, muestras, acuerdos ni fecha de lanzamiento).
 - [x] Suite completa de documentación en español argentino (`.es-AR.md`) y en inglés con enlaces bidireccionales de consulta.
 
 Estos hitos no significan que todo cambio posterior esté validado ni que los verificadores corran automáticamente en CI. Consultá [VERIFICATION.es-AR.md](docs/VERIFICATION.es-AR.md).

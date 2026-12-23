@@ -1,6 +1,6 @@
 # VERUM — Documentación en español argentino
 
-**Idioma:** español de Argentina (`es-AR`). **Revisión de traducciones:** 3 de octubre de 2026.
+**Idioma:** español de Argentina (`es-AR`). **Revisión de traducciones:** 3 de octubre de 2026. **Actualización:** 23 de diciembre de 2026.
 
 Este índice reúne la documentación del proyecto para leer y trabajar en español argentino. Se usa voseo natural y vocabulario local —remera, buzo, calce, talles— sin agregar jerga artificial. Las claves técnicas, rutas, comandos y nombres propios se conservan. Las traducciones están junto a sus originales con el sufijo `.es-AR.md`.
 
@@ -20,6 +20,7 @@ Este índice reúne la documentación del proyecto para leer y trabajar en espa�
 | Consignas de reemplazo | [PLACEHOLDERS](../PLACEHOLDERS.md) | — | Ya estaba en español; no se duplica. |
 | Universo y dirección creativa | [Versión argentina](../CREATIVE-DIRECTION.es-AR.md) | [English](../CREATIVE-DIRECTION.md) | Dirección vigente, con registros históricos fechados. |
 | Hoja de ruta | [Versión argentina](../ROADMAP.es-AR.md) | [English](../ROADMAP.md) | Implementación y posibles próximos pasos. |
+| Estrategia para Buenos Aires | [Versión argentina](strategy/README.es-AR.md) | [English](strategy/README.md) | [Resumen para decidir](strategy/BRIEF.md#ar) con [fuentes](strategy/EVIDENCE.md) y [guía de prueba](strategy/PILOT.es-AR.md). Sin acuerdos ni lanzamientos confirmados. |
 | Arquitectura | [Versión argentina](ARCHITECTURE.es-AR.md) | [English](ARCHITECTURE.md) | Descripción contrastada con las fuentes locales. |
 | Guía editorial | [Versión argentina](CONTENT-GUIDE.es-AR.md) | [English](CONTENT-GUIDE.md) | Ejemplos con campos actuales; ficción identificada. |
 | Verificación | [Versión argentina](VERIFICATION.es-AR.md) | [English](VERIFICATION.md) | Alcance real de controles y revisión visual. |

@@ -140,5 +140,6 @@ Project documentation maintains parity between Argentine Spanish (`es-AR`) and E
 - **Central Index:** [`docs/README.es-AR.md`](README.es-AR.md) catalogues all operational and consultation documents.
 - **Language Pairs:** Root and `docs/` technical guides feature a localized `.es-AR.md` companion with header language toggles.
 - **Consultation Copies:** Working instructions (`AGENT-INSTRUCTIONS.es-AR.md`, `ARCHETYPES.es-AR.md`, `PROMPTS.es-AR.md`, `project-description.es-AR.md`) provide local reading copies while preserving technical identifiers, configuration keys, and original prompts.
+- **Strategy Package:** Internal Buenos Aires desk research, decision brief, and visual test sheets live in [`docs/strategy/`](strategy/README.md) outside Hugo's `content/` tree.
 - **Independence from Content Tree:** Documentation files remain outside Hugo's `content/` hierarchy, avoiding inadvertent generation of public routes.
 
