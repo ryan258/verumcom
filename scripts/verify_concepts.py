@@ -5,7 +5,6 @@ from collections import Counter
 from html.parser import HTMLParser
 import json
 from pathlib import Path
-import sys
 import tomllib
 from urllib.parse import unquote, urljoin, urlsplit
 
