@@ -33,7 +33,7 @@ other = "Navegación principal"
 other = "INDUMENTARIA INDEPENDIENTE"
 
 [footer_tagline]
-other = "Ropa. Ideas. Personas.<br>Desde Buenos Aires, con identidad."
+other = "Indumentaria independiente.<br>Buenos Aires, Argentina."
 
 [footer_explore]
 other = "Explorá"
@@ -45,7 +45,7 @@ other = "En persona"
 other = "Conectá"
 
 [footer_note]
-other = "UNA CIUDAD.<br>MUCHAS MIRADAS."
+other = "HACÉ LUGAR."
 
 [footer_privacy]
 other = "Privacidad"
@@ -73,55 +73,37 @@ other = "legal/terminos"
 
 # Home
 [home_artist_intro]
-other = "Dos artistas. Seis piezas."
+other = "Del papel a la tela"
 
 [home_artist_copy]
-other = "Memoria en capas. Cambio en trazos. Dos mundos imaginados que toman forma en ropa cotidiana."
+other = "¿Qué queda de un afiche cuando le pegan otro encima? ¿Qué pasa si dejamos las líneas de guía a la vista? Dos colecciones imaginarias nacen de esas preguntas."
 
 [home_veritas_title]
-other = "Las ideas también se visten."
+other = "¿Qué dejarías afuera?"
 
 [home_eyebrow]
-other = "De Buenos Aires. Para la calle."
-
-[home_h1_1]
-other = "IDEAS"
-
-[home_h1_2]
-other = "QUE SE"
-
-[home_h1_3]
-other = "LLEVAN."
-
-[home_lede]
-other = "Capas de color. Marcas de trabajo. Ropa cotidiana.<br>Una propuesta de indumentaria desde Buenos Aires."
+other = "Buenos Aires / Ideas que se llevan"
 
 [home_cta_lookbook]
 other = "Explorá el lookbook"
 
 [home_cta_story]
-other = "Detrás de VERUM"
-
-[home_model_alt]
-other = "Modelo con campera negra VERUM, de espaldas en una calle de Buenos Aires."
-
-[home_origin]
-other = "ORIGEN: LA CALLE"
+other = "Leé el manifiesto"
 
 [home_campaign]
-other = "CAMPAÑA 001 — LO REAL"
+other = "Estudio de corte N.º 01"
 
 [home_hero_disclosure]
-other = "MODELO GENERADO CON IA · IMAGEN PROVISORIA"
+other = "Escena creada con IA"
 
 [home_strip_1]
-other = "ROPA CON IDENTIDAD"
+other = "HACÉ LUGAR"
 
 [home_strip_2]
-other = "IDEAS DE BUENOS AIRES"
+other = "IDEAS QUE SE LLEVAN"
 
 [home_strip_3]
-other = "DE LA IDEA A LA PRENDA"
+other = "BUENOS AIRES"
 
 # Newsletter
 [cta_subscribe_btn]
@@ -213,7 +195,7 @@ other = "Todavía no hay puntos de venta. Las piezas de la serie actual son conc
 other = "Ver Lookbook"
 
 [manifesto_kicker]
-other = "DECLARACIÓN DE PRINCIPIOS // CABA"
+other = "VERUM / MANIFIESTO / BUENOS AIRES"
 
 [manifesto_footer]
 other = "VERUM // IDEAS QUE SE LLEVAN // BUENOS AIRES"
@@ -332,10 +314,10 @@ other = "La otra conversación"
 other = "Detrás de VERUM"
 
 [brand_project_intro]
-other = "VERUM es un proyecto de indumentaria independiente que se está construyendo en Buenos Aires. La idea: ropa con peso, identidad propia y un vínculo directo con quienes la hacen."
+other = "VERUM es una marca independiente de indumentaria de Buenos Aires. Hacé lugar es una idea para reunir en una misma mesa a quienes dibujan, cosen y usan la ropa."
 
 [brand_process]
-other = "Para pasar del dibujo a una prenda, falta probar el calce, la tela y la estampa en una muestra. Las piezas de este sitio muestran la dirección propuesta; todavía no son prendas terminadas."
+other = "El Escalón está en estudio. Las seis piezas ilustradas del lookbook son otra exploración. Los artistas y las entrevistas son ficticios. Todavía falta probar las prendas y no están a la venta."
 
 [home_garment_note]
 other = "Diseños de la serie actual · Ilustraciones conceptuales, sin venta."

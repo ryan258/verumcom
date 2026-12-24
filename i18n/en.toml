@@ -33,7 +33,7 @@ other = "Main navigation"
 other = "INDEPENDENT STREETWEAR"
 
 [footer_tagline]
-other = "Clothing. Ideas. People.<br>From Buenos Aires, with identity."
+other = "Independent clothing.<br>Buenos Aires, Argentina."
 
 [footer_explore]
 other = "Explore"
@@ -45,7 +45,7 @@ other = "In person"
 other = "Connect"
 
 [footer_note]
-other = "ONE CITY.<br>MANY PERSPECTIVES."
+other = "MAKE ROOM."
 
 [footer_privacy]
 other = "Privacy"
@@ -73,55 +73,37 @@ other = "legal/terms"
 
 # Home
 [home_artist_intro]
-other = "Two artists. Six pieces."
+other = "From paper to cloth"
 
 [home_artist_copy]
-other = "Memory in layers. Change in lines. Two imagined worlds taking shape in everyday clothing."
+other = "What survives when one poster is pasted over another? What if we leave the guide marks in? Two imagined collections start with those questions."
 
 [home_veritas_title]
-other = "Ideas can be worn, too."
+other = "What would you leave out?"
 
 [home_eyebrow]
-other = "From Buenos Aires. For the streets."
-
-[home_h1_1]
-other = "IDEAS"
-
-[home_h1_2]
-other = "YOU CAN"
-
-[home_h1_3]
-other = "WEAR."
-
-[home_lede]
-other = "Layers of colour. Working marks. Everyday clothing.<br>A clothing concept from Buenos Aires."
+other = "Buenos Aires / Ideas you can wear"
 
 [home_cta_lookbook]
 other = "Explore the lookbook"
 
 [home_cta_story]
-other = "Behind VERUM"
-
-[home_model_alt]
-other = "Model wearing a black VERUM jacket, looking back on a Buenos Aires street."
-
-[home_origin]
-other = "ORIGIN: THE STREET"
+other = "Read the manifesto"
 
 [home_campaign]
-other = "CAMPAIGN 001 — THE REAL"
+other = "Cut study No. 01"
 
 [home_hero_disclosure]
-other = "AI-GENERATED MODEL · PLACEHOLDER IMAGE"
+other = "AI-generated scene"
 
 [home_strip_1]
-other = "CLOTHING WITH IDENTITY"
+other = "MAKE ROOM"
 
 [home_strip_2]
-other = "IDEAS FROM BUENOS AIRES"
+other = "IDEAS YOU CAN WEAR"
 
 [home_strip_3]
-other = "FROM IDEA TO GARMENT"
+other = "BUENOS AIRES"
 
 # Newsletter
 [cta_subscribe_btn]
@@ -213,7 +195,7 @@ other = "There are no stockists yet. The pieces in the current series are concep
 other = "View Lookbook"
 
 [manifesto_kicker]
-other = "STATEMENT OF PRINCIPLES // CABA"
+other = "VERUM / MANIFESTO / BUENOS AIRES"
 
 [manifesto_footer]
 other = "VERUM // IDEAS YOU CAN WEAR // BUENOS AIRES"
@@ -332,10 +314,10 @@ other = "The other conversation"
 other = "Behind VERUM"
 
 [brand_project_intro]
-other = "VERUM is an independent clothing project taking shape in Buenos Aires. The idea: heavyweight clothing, a distinct identity and a direct connection to the people who make it."
+other = "VERUM is an independent clothing label from Buenos Aires. Make Room is a proposal to bring the people who draw, sew and wear the clothes to the same table."
 
 [brand_process]
-other = "Moving from a drawing to a garment still needs a sample to assess fit, fabric and print. The pieces on this site show the proposed direction; they are not finished garments yet."
+other = "El Escalón is a design study. The six illustrated lookbook pieces are a separate exploration. The artists and interviews are fictional. These designs still need to be tested and are not for sale."
 
 [home_garment_note]
 other = "Designs from the current series · Concept illustrations, not for sale."

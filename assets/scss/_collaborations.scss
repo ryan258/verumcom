@@ -138,19 +138,6 @@
   .artist-card__image img, .concept-piece-card img { transition: none; }
 }
 
-/* Current garments lead the homepage and lookbook. */
-.launch-hero { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; padding: 3rem var(--gutter); align-items: center; }
-.launch-hero > *, .launch-hero__pieces > * { min-width: 0; }
-.launch-hero__copy > .eyebrow { margin-bottom: 1rem; }
-.launch-hero h1 { color: var(--ink); font-size: clamp(3.5rem, 7.5vw, 8rem); line-height: 1.02; max-width: 8ch; }
-.launch-hero h1 span { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: .15em; text-underline-offset: -.1em; text-decoration-skip-ink: none; }
-.launch-hero__copy > p:not(.eyebrow) { max-width: 40ch; margin-top: 1.5rem; line-height: 1.65; }
-.launch-hero__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; margin-top: 1.5rem; }
-.launch-hero__pieces { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
-.launch-hero__pieces a { display: block; }
-.launch-hero__pieces img { display: block; width: 100%; height: auto; }
-.launch-hero__pieces a > span { display: flex; align-items: center; justify-content: space-between; min-height: 44px; gap: .5rem; font-size: .9rem; font-weight: 600; }
-.launch-hero__caption { grid-column: 1 / -1; font: .75rem/1.6 var(--font-mono); color: var(--ink-readable); }
 .piece-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem 1.5rem; }
 .piece-grid .concept-piece-card h2 { font: 650 1.15rem/1.4 var(--font-body); text-transform: none; margin: .4rem 0; }
 .lookbook-heading { margin-bottom: 2rem; max-width: 48rem; }
@@ -169,11 +156,6 @@
 .contact-page__intro { max-width: 54ch; line-height: 1.7; margin: 1rem 0 2rem; }
 .contact-page .contact-form { max-width: 40rem; margin-top: 3rem; }
 @media (max-width: 760px) {
-  .launch-hero { grid-template-columns: 1fr; padding-block: 1.5rem; gap: 1.5rem; }
-  .launch-hero h1 { font-size: clamp(2.8rem, 12vw, 5rem); max-width: 12ch; }
-  .launch-hero__copy > .eyebrow { font-size: .65rem; margin-bottom: .65rem; }
-  .launch-hero__copy > p:not(.eyebrow), .launch-hero__actions { margin-top: 1rem; }
-  .launch-hero__actions { gap: .5rem 1rem; }
   .piece-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem .8rem; }
   .piece-grid .concept-piece-card h2, .piece-grid .concept-piece-card h3 { font-size: 1rem; }
   .piece-grid .concept-piece-card__body { padding-top: .75rem; }

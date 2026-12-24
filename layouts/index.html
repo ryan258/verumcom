@@ -1,21 +1,42 @@
 {{ define "main" }}
 {{ $lookbook := relref . "lookbook" }}
 {{ $about := relref . (i18n "path_manifesto") }}
-<section class="launch-hero paper-surface" aria-labelledby="campaign-title">
-  <div class="launch-hero__copy">
+<section class="street" aria-labelledby="campaign-title">
+  {{ $hero := resources.Get .Params.hero }}
+  {{ $small := $hero.Resize "800x webp" }}
+  <img class="street__photo" src="{{ $hero.RelPermalink }}" srcset="{{ $small.RelPermalink }} 800w, {{ $hero.RelPermalink }} {{ $hero.Width }}w" sizes="100vw" width="{{ $hero.Width }}" height="{{ $hero.Height }}" alt="{{ .Params.hero_alt }}" fetchpriority="high">
+  <div class="street__copy">
     <p class="eyebrow">{{ i18n "home_eyebrow" }}</p>
-    <h1 id="campaign-title">{{ i18n "home_h1_1" }} {{ i18n "home_h1_2" }} <span>{{ i18n "home_h1_3" }}</span></h1>
-    <p>{{ i18n "home_lede" | safeHTML }}</p>
-    <div class="launch-hero__actions"><a href="{{ $lookbook }}" class="btn btn--ink">{{ i18n "home_cta_lookbook" }} <span aria-hidden="true">↗</span></a><a href="{{ $about }}#equipo" class="text-link">{{ i18n "behind_verum" }}</a></div>
+    <h1 id="campaign-title">{{ .Params.campaign }}<span>.</span></h1>
+    <div class="street__actions">
+      <a class="btn" href="#el-escalon">{{ .Params.series_link }} <span aria-hidden="true">↓</span></a>
+      <a class="text-link" href="{{ $lookbook }}">Lookbook <span aria-hidden="true">↗</span></a>
+    </div>
   </div>
-  <div class="launch-hero__pieces">
-    {{ range slice "lookbook/registro" "lookbook/cota" }}
-      {{ with $.Site.GetPage . }}
-      <figure><a href="{{ .RelPermalink }}">{{ partial "collaboration-image.html" (dict "src" .Params.art "alt" (printf "%s — %s" .Title (i18n "design_illustration")) "loading" "eager") }}<span>{{ .Title }} <span aria-hidden="true">↗</span></span></a></figure>
-      {{ end }}
+  <p class="street__credit eyebrow">Villa Crespo <span aria-hidden="true">/</span> {{ i18n "home_hero_disclosure" }}</p>
+</section>
+
+<section id="el-escalon" class="cut paper-surface" aria-labelledby="cut-title">
+  <div class="cut__copy">
+    <p class="eyebrow">{{ i18n "home_campaign" }}</p>
+    <h2 id="cut-title">El Escalón</h2>
+    <p class="cut__lead">{{ .Params.series_intro }}</p>
+    <p>{{ .Params.series_copy }}</p>
+    <a class="text-link" href="{{ $about }}">{{ i18n "home_cta_story" }} <span aria-hidden="true">↗</span></a>
+  </div>
+  <fieldset class="cut__gallery">
+    <legend class="eyebrow">{{ .Params.series_nav }}</legend>
+    {{ range $index, $study := .Params.studies }}
+      <input type="radio" name="study" id="study-{{ $index }}" {{ if eq $index 0 }}checked{{ end }}>
+      <label for="study-{{ $index }}"><span>{{ printf "%02d" (add 1 $index) }}</span> {{ .title }}<small>{{ .place }}</small></label>
+      <div class="cut__frame">
+        {{ $image := resources.Get (printf "images/calle/%s.webp" .image) }}
+        {{ $preview := $image.Resize "560x webp" }}
+        <img src="{{ $image.RelPermalink }}" srcset="{{ $preview.RelPermalink }} 560w, {{ $image.RelPermalink }} {{ $image.Width }}w" sizes="(max-width: 760px) 95vw, 44vw" width="{{ $image.Width }}" height="{{ $image.Height }}" alt="{{ .alt }}" loading="lazy">
+      </div>
     {{ end }}
-    <p class="launch-hero__caption">{{ i18n "home_garment_note" }}</p>
-  </div>
+    <p class="cut__credit eyebrow">{{ .Params.series_status }}</p>
+  </fieldset>
 </section>
 <section class="home-pieces section" aria-labelledby="pieces-title">
   <div class="collection-heading"><div><p class="eyebrow">LOOKBOOK / 01—02</p><h2 id="pieces-title">{{ i18n "six_pieces" }}</h2></div><a class="text-link" href="{{ $lookbook }}">{{ i18n "view_all_pieces" }} ↗</a></div>
@@ -28,7 +49,7 @@
   <div class="collection-heading"><div><p class="eyebrow">{{ i18n "artist_series" }} / {{ i18n "concept_label" }}</p><h2 id="collection-title">{{ i18n "home_artist_intro" }}</h2></div><a class="text-link" href="{{ relref . "drops" }}">{{ i18n "all_collections" }} ↗</a></div>
   <p class="home-collaborations__intro">{{ i18n "home_artist_copy" }}</p>
   {{ partial "artist-cards.html" . }}
-  {{ partial "concept-note.html" . }}
+  <a class="text-link home-team" href="{{ $about }}#equipo">{{ i18n "behind_verum" }} <span aria-hidden="true">↗</span></a>
 </section>
 <section class="home-veritas paper-surface" aria-labelledby="journal-title"><div class="collection-heading"><div><p class="eyebrow">{{ i18n "editorial_name" }} / {{ i18n "imagined_conversations" }}</p><h2 id="journal-title">{{ i18n "home_veritas_title" }}</h2></div><a class="text-link" href="{{ relref . "veritas" }}">{{ i18n "read_interviews" }} ↗</a></div><div class="home-veritas__stories">{{ range (where .Site.RegularPages "Section" "veritas").ByWeight }}<article><p class="eyebrow">{{ .Params.artist_name }}</p><h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3><p>{{ .Description }}</p><a href="{{ .RelPermalink }}" class="text-link">{{ i18n "read_interview" }} ↗</a></article>{{ end }}</div></section>
 
