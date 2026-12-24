@@ -1,6 +1,6 @@
 ---
-title: "Ideas que se llevan"
-description: "El universo de VERUM: capas de memoria, marcas de trabajo y ropa cotidiana. Una dirección de indumentaria en desarrollo en Buenos Aires."
+title: "Hacé lugar."
+description: "El manifiesto de VERUM. Una mesa en una feria, una decisión sobre una remera y un motivo para volver."
 translationKey: "manifesto"
 draft: false
 layout: "manifesto"
@@ -10,36 +10,26 @@ layout: "manifesto"
 # La guía y los ejemplos de reemplazo están en PLACEHOLDERS.md, P01.
 ---
 
-Una tinta que deja ver la anterior. Una línea que muestra cómo se pensó una forma. Una prenda que encuentra su lugar en un día cualquiera. **VERUM propone llevar esas ideas al cuerpo.** Buenos Aires es el punto de partida para mirar; ninguna colección puede hablar por toda la ciudad.
+Llegás a una feria con diez ejemplares de tu primer fanzine abajo del brazo. No queda una mesa libre. Alguien corre su pila un poco y te dice **«Ponelos acá»**.
 
-Hoy este universo se cuenta con seis diseños, dos artistas ficticios y conversaciones imaginadas. Las escenas de taller son imágenes generadas; las prendas son ilustraciones. Sirven para discutir una dirección, no para demostrar cómo se siente una tela ni anunciar una colaboración real.
+Nos gusta pensar que una marca de ropa puede hacer algo así.
 
-## Capas que dejan lugar
+## El ancho de un fanzine
 
-Nos interesa lo que cambia sin borrar del todo lo anterior. En **Sobreimpreso**, tres planos desfasados dejan respirar el fondo crudo de Registro. Persistencia amplía el gesto sobre una espalda. Testigo lo reduce a tres barras bordadas.
+En Buenos Aires podés cruzarte con un dibujo pegado en una persiana, volver a verlo en la entrada de un recital y recién a la tercera vez enterarte de quién lo hizo.
 
-La memoria funciona acá como una pregunta de diseño: qué conservar, qué transformar y cuánto espacio dejar. Los signos son inventados. Un cartel, una obra o una historia de otra persona no se vuelven nuestros por estar a la vista.
+Queremos que ese nombre viaje con el dibujo. Que quien lo hizo pueda decidir qué parte se estampa, cuánto cobra y cómo firma. Y que quien corta y cose tenga el mismo lugar para proponer un cambio.
 
-## Marcas de una decisión
+## La segunda vuelta
 
-Una línea auxiliar puede mostrar de dónde salió un dibujo. En **En Obra**, el ángulo abierto de Cota, el trazo de la espalda de Trazo y el bordado de Escuadra comparten esa lógica. El proceso deja una marca legible.
+Imaginate que te llevás una remera a probar. En el bondi, la tira del bolso te aprieta justo donde se juntan dos costuras. Te la acomodás una vez, dos, tres. Al cuarto viaje, elegís otra.
 
-Esa apertura pertenece a la gráfica. La confección necesita resolución: una costura firme, una estampa que funcione sobre tela, un calce que se pueda comprobar. Los diagramas de estas piezas son motivos gráficos; no son medidas ni instrucciones de fabricación.
+Ahí empieza la parte que nos interesa. Volver a la misma mesa con las dos versiones. Que puedas señalar la costura y decir **«Esa la movimos»**.
 
-## Lugar para un día cualquiera
+Esa es la idea de [El Escalón]({{< relref "/" >}}#el-escalon). Hoy es un dibujo que baja un cuadrado a la altura de los hombros. Mañana, si molesta, se mueve.
 
-Una remera, un buzo, una gorra. Tres formas conocidas para que el gesto de cada colección tenga lugar sin ocuparlo todo. Un frente tranquilo puede convivir con una espalda que se lee de lejos. La ropa tiene que permitir movimiento, no exigir una pose.
+## ¿A quién le hacés lugar?
 
-El peso, la comodidad y la duración todavía se tienen que probar. Una muestra deberá mostrar cómo cae la tela, qué pasa al levantar los brazos, cómo se siente una costura y qué cambia con el uso y el lavado. Hasta entonces, los materiales y gramajes son objetivos de diseño.
+La próxima vez que te pregunten de dónde salió la estampa de tu remera, probá contar quién la dibujó. Si tenés su laburo a mano, mostralo.
 
-## Personas con nombre propio
-
-Queremos que cada colaboración permita entender quién tomó una decisión y por qué. **En proceso** sigue ese recorrido: una observación, una elección, una prenda. La pregunta más útil puede ser qué se descartó o qué todavía no funciona.
-
-Las voces actuales de Lucía Ferreyra y Tomás Varela son ficticias. Una conversación real tendrá su propia voz, créditos y permiso de publicación. Los nombres, los barrios y los oficios no se intercambian como decoración.
-
-## Lo que mostramos hoy
-
-El lookbook presenta propuestas, sin venta ni reservas. No hay fechas de lanzamiento ni puntos de encuentro confirmados. Cuando exista una muestra, podremos mostrarla como muestra, con sus avances y sus límites. Cuando haya una colaboración real, la contaremos con quienes la hicieron.
-
-La identidad se construye también así: nombrando cada cosa por lo que es, dejando espacio para corregirla y mostrando qué cambió entre la idea y la prenda.
+A veces, para que dos personas se conozcan, alcanza con que una tercera se acuerde de las dos.

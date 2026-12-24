@@ -5,15 +5,15 @@
       {{ i18n "manifesto_kicker" }}
     </div>
 
-    <h1 class="manifesto-break__lead glitch-text">
+    <h1 class="manifesto-break__lead">
       {{ .Title }}
     </h1>
-
-    {{ partial "brand-story.html" . }}
 
     <div class="manifesto-break__body">
       {{ .Content }}
     </div>
+
+    {{ partial "brand-story.html" . }}
 
     <div class="manifesto-break__footer">
       <span class="mono-meta manifesto-break__footer-meta">{{ i18n "manifesto_footer" }}</span>
