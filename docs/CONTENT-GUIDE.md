@@ -44,11 +44,36 @@ The current catalog is a **fictional design study** demonstrating structure, aes
 
 ### Disclosure Integrity
 - Both public collections and garment pages feature explicit disclaimer banners identifying the series as a concept study.
+- The homepage campaign (**«Hacé lugar / Make room»**) and *El Escalón* cut-study section (`#el-escalon`) use four AI-generated street scenes in `assets/images/calle/` (`01-chacarita.webp` to `04-parque-centenario.webp`). They are disclosed as AI-generated design-study scenes and explicitly separated from the six illustrated lookbook pieces and fictional artists.
 - Review the complete person/interview/image/garment unit before changing disclosures. Current templates retain concept notices even if `concept` changes; do not remove notices globally while fictional items remain.
 
 ---
 
 ## 4. Content Models & Front Matter
+
+### Homepage Campaign & Cut Study (`content/{lang}/_index.md`)
+Front matter drives the Villa Crespo campaign hero and the three-view *El Escalón* radio gallery (`studies`). Image names resolve to `assets/images/calle/{image}.webp`.
+
+```yaml
+---
+title: "VERUM — Ideas you can wear"
+description: "Make room. Independent clothing from Buenos Aires. See El Escalón, a cut in development, and six illustrated pieces in the VERUM lookbook."
+translationKey: "home"
+hero: "images/calle/02-villa-crespo.webp"
+hero_alt: "Two people cross an avenue in Villa Crespo. An ivory panel steps down the back of a black sweatshirt. AI-generated scene."
+campaign: "Make room"
+series_link: "See El Escalón"
+series_intro: "You know when someone moves their bag off the seat next to them so you can sit down? We want to wear that gesture on our backs."
+series_copy: "At the shoulders, the seam drops one square and comes back up. We drew it on paper and imagined it here. In two colours, you can spot it from across the street. In a single colour, you find it up close."
+series_status: "Design study · AI-generated images"
+series_nav: "Choose a view of El Escalón"
+studies:
+  - image: "01-chacarita"
+    place: "Chacarita"
+    title: "Contrast tee"
+    alt: "The stepped black shoulder panel on an ivory tee in the shade of plane trees."
+---
+```
 
 ### Garment (`content/{lang}/lookbook/{slug}/index.md`)
 Existing Spanish concept example. Field names and reference values must remain unchanged when translating prose. For a new page, use the archetype with `draft: true`.

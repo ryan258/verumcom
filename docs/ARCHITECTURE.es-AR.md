@@ -2,7 +2,7 @@
 
 **Español (Argentina)** · [English](ARCHITECTURE.md) · [Índice](README.es-AR.md)
 
-Arquitectura del sitio estático y criterios técnicos. Las descripciones se contrastaron con las fuentes locales el 3 de octubre de 2026; no demuestran el estado de un despliegue público.
+Arquitectura del sitio estático y criterios técnicos. Las descripciones se contrastaron con las fuentes locales el 24 de diciembre de 2026; no demuestran el estado de un despliegue público.
 
 ## 1. Vista general
 
@@ -44,7 +44,7 @@ layouts/
 ├── _default/
 │   ├── baseof.html          # Documento, metadatos, navegación y pie
 │   ├── contact.html         # Contacto con canal confirmado o estado pendiente
-│   ├── manifesto.html       # Manifiesto y equipo
+│   ├── manifesto.html       # Manifiesto («Hacé lugar / Make room») seguido de la sección #equipo
 │   ├── single.html          # Página genérica
 │   └── stockists.html       # Puntos de venta y estado vacío
 ├── drops/
@@ -65,7 +65,7 @@ layouts/
 ├── veritas/
 │   ├── list.html            # Índice de entrevistas
 │   └── single.html          # Tres capítulos con prendas vinculadas
-├── index.html               # Portada centrada en prendas
+├── index.html               # Portada callejera, estudio El Escalón sin JS, lookbook, drops y En proceso
 └── robots.txt               # Directivas de rastreo
 ```
 
@@ -86,10 +86,11 @@ Fragmento actual de compilación:
 
 ### Imágenes
 
-- Láminas de prendas y escenas en `assets/images/`.
-- Escenas rasterizadas: variantes WebP de 640 y 1280 px. Las láminas SVG se sirven directamente.
+- Láminas de prendas y escenas de taller en `assets/images/collaborations/`.
+- Escenas rasterizadas de taller: variantes WebP de 640 y 1280 px. Las láminas SVG se sirven directamente.
 - Metadatos sociales: JPEG de 1200 × 630. Calidad configurada de WebP/JPEG: `85`. El componente de imágenes de colaboración no incluye una alternativa JPEG separada.
-- El componente emite `alt`, `width` y `height`, usa `loading="lazy"` por defecto y admite `loading="eager"`. No emite `fetchpriority`. Las dimensiones ayudan a reservar espacio; no prueban ausencia de saltos de diseño.
+- El componente `collaboration-image.html` emite `alt`, `width` y `height`, usa `loading="lazy"` por defecto y admite `loading="eager"`. No emite `fetchpriority`. Las dimensiones ayudan a reservar espacio; no prueban ausencia de saltos de diseño.
+- Escenas callejeras de estudio (WebP generadas con IA: `01-chacarita.webp` a `04-parque-centenario.webp`) en `assets/images/calle/`, procesadas con Hugo Pipes directamente desde `layouts/index.html`: la portada de Villa Crespo genera una variante WebP de `800w` con `fetchpriority="high"`, y las tres vistas de *El Escalón* generan variantes WebP de `560w` con `loading="lazy"`.
 
 ### Tarjetas para compartir
 
@@ -103,7 +104,8 @@ Las seis tarjetas de 1200 × 630 están en `assets/images/social/`, se generan c
 | `_typography.scss` | Títulos Anton, lectura sans, metadatos Space Mono, interlínea y espaciado. |
 | `_nav.scss` | Encabezado, menú móvil, idiomas y enlaces de escritorio. |
 | `_editorial.scss` | Superficies editoriales, controles compartidos, adaptación, lectura del manifiesto y colores forzados. |
-| `_collaborations.scss` | Grillas, colecciones, prendas, entrevistas, portada y presentación de equipo/contacto. |
+| `_collaborations.scss` | Grillas, colecciones, lookbook, prendas, entrevistas y presentación de equipo/contacto. |
+| `_street.scss` | Portada callejera (`.street`, remate escalonado que repite la costura de *El Escalón*), galería de estudio de corte sin JavaScript (`.cut`), enlace al equipo en inicio y estilos de lectura del manifiesto. |
 | `_components.scss` | Botones, tarjetas y estilos base del manifiesto. |
 | `_forms.scss` | Presentación de formularios, campos, foco y estados. |
 | `_glitch.scss` | Acentos de glitch e interacciones visuales. |
@@ -112,7 +114,7 @@ Las seis tarjetas de 1200 × 630 están en `assets/images/social/`, se generan c
 
 ## 6. Mejora progresiva, accesibilidad e integridad
 
-1. **Base sin JavaScript:** contenido y navegación deben seguir usándose si falla el script. El menú móvil conserva una lista dentro del flujo del documento. Esto no equivale a conformidad completa.
+1. **Base sin JavaScript:** contenido, navegación y el selector de vistas de *El Escalón* en portada (`<fieldset class="cut__gallery">` con botones de radio nativos y CSS) siguen usándose si falla el script. El menú móvil conserva una lista dentro del flujo del documento. Esto no equivale a conformidad completa.
 2. **Teclado y foco:** enlace inicial para saltar a `#main-content`, indicadores `:focus-visible` y cierre con Escape que devuelve el foco al botón del menú.
 3. **Movimiento y contraste:** reglas para `prefers-reduced-motion: reduce` y `forced-colors: active`. La presencia de CSS no reemplaza las pruebas de uso.
 4. **Seguridad y contacto:** los encabezados del servidor y CSP requieren inspección de la respuesta publicada; una compilación local no establece una CSP activa. Los enlaces de puntos de venta que abren otra pestaña usan `rel="noopener noreferrer"`. Contacto prioriza el canal principal confirmado, luego un endpoint configurado sin `placeholder`, y en su ausencia muestra un estado pendiente. El endpoint del formulario es independiente de `contact_verified` y requiere confirmación propia.

@@ -41,11 +41,35 @@ El catálogo es un **estudio de diseño ficticio** que muestra estructura, esté
 
 ### Integridad de las aclaraciones
 
-Las colecciones y prendas públicas identifican su estado conceptual. Antes de cambiar ese encuadre, revisá la unidad completa: persona, entrevista, imágenes y prenda. Las plantillas mantienen los avisos aunque cambie `concept`; no los quites globalmente mientras haya piezas ficticias.
+Las colecciones y prendas públicas identifican su estado conceptual. La campaña de portada (**«Hacé lugar / Make room»**) y la sección del estudio de corte *El Escalón* (`#el-escalon`) usan cuatro escenas callejeras generadas con IA en `assets/images/calle/` (`01-chacarita.webp` a `04-parque-centenario.webp`), declaradas como estudio de diseño con IA y separadas explícitamente de las seis piezas ilustradas del lookbook y de los artistas ficticios. Antes de cambiar ese encuadre, revisá la unidad completa: persona, entrevista, imágenes y prenda. Las plantillas mantienen los avisos aunque cambie `concept`; no los quites globalmente mientras haya piezas ficticias.
 
 ## 4. Modelos de contenido y front matter
 
 Las claves técnicas, rutas e identificadores no se traducen. Para crear páginas nuevas, usá los arquetipos con `draft: true`. Los ejemplos siguientes corresponden al contenido conceptual actual; no acreditan una colaboración real.
+
+### Portada y estudio de corte (`content/{lang}/_index.md`)
+El front matter controla la portada callejera de Villa Crespo y la galería de tres vistas de *El Escalón* (`studies`). Cada nombre de `image` resuelve a `assets/images/calle/{image}.webp`.
+
+```yaml
+---
+title: "VERUM — Ideas que se llevan"
+description: "Hacé lugar. Indumentaria independiente de Buenos Aires. Mirá El Escalón, un corte en estudio, y las seis piezas ilustradas del lookbook de VERUM."
+translationKey: "home"
+hero: "images/calle/02-villa-crespo.webp"
+hero_alt: "Dos personas cruzan una avenida en Villa Crespo. En la espalda del buzo negro, una franja cruda baja un escalón. Escena creada con IA."
+campaign: "Hacé lugar"
+series_link: "Ver El Escalón"
+series_intro: "¿Viste cuando alguien corre la mochila del asiento de al lado para que te sientes? Queremos llevar ese gesto en la espalda."
+series_copy: "A la altura de los hombros, la costura baja un cuadrado y vuelve a subir. La dibujamos en papel y la imaginamos así. Con dos colores la ves desde la otra vereda. Al tono, la descubrís de cerca."
+series_status: "Estudio de diseño · Imágenes con IA"
+series_nav: "Elegí una vista de El Escalón"
+studies:
+  - image: "01-chacarita"
+    place: "Chacarita"
+    title: "Remera en contraste"
+    alt: "Espalda de una remera cruda con un canesú negro escalonado, bajo la sombra de los plátanos."
+---
+```
 
 ### Prenda (`content/{lang}/lookbook/{slug}/index.md`)
 Ejemplo conceptual actual en español. Conservá nombres de campo y referencias al traducir el texto. Para una página nueva, usá el arquetipo con `draft: true`.

@@ -55,7 +55,7 @@ python3 scripts/verify_review.py "$PREVIEW_DIR"
 # Conservar PREVIEW_DIR para la revisión en navegador.
 ```
 
-Resultado registrado el 3 de octubre, no una ejecución nueva de esta traducción:
+Resultado registrado (verificado nuevamente el 24 de diciembre de 2026; la cantidad de enlaces puede cambiar con el contenido):
 
 ```text
 PASS: 28 rendered pages; 20 localized content items; 720 local links; bilingual relationships, interview anchors, images, disclosures and retired-route cleanup verified.
@@ -80,6 +80,7 @@ Abrí `http://127.0.0.1:8766/` y elegí las comprobaciones pertinentes al cambio
 | Salto al contenido | `#main-content` | Presioná Tab al cargar; comprobá que el enlace aparezca y lleve el foco al contenido. |
 | Menú móvil | `<button class="site-header__toggle">` | Abrí el menú, revisá `aria-expanded`, cerrá con Escape y verificá el retorno del foco. |
 | Foco visible | `:focus-visible` | Recorré botones y enlaces con teclado y revisá que el indicador se distinga. |
+| Galería El Escalón | `<fieldset class="cut__gallery">` | Entrá con Tab al selector de tres vistas, alterná con flechas y toque/clic, y comprobá el foco visible y el cambio de imagen sin JavaScript. |
 | Alto contraste | `forced-colors: active` | Emulá colores forzados y comprobá bordes, foco y botones. |
 | Idiomas | `es` ↔ `en` | Cambiá de idioma en prendas y colecciones y verificá la correspondencia. |
 

@@ -68,6 +68,7 @@ This document tracks implementation and possible next steps. Completed items des
 - [x] Integrated automated verification into isolated temporary preview environments.
 - [x] Configured GitNexus code intelligence knowledge graph and blast-radius tracking (re-indexed 23 December 2026: 662 symbols, 857 relationships, 0 execution flows).
 - [x] Completed internal Buenos Aires strategy desk-research package (`docs/strategy/`) with bilingual decision brief, *El Escalón* visual proposal, blind comparison sheets, cost stress tests, and unsent field drafts (no external commitments, samples, partners, or launch dates implied).
+- [x] Implemented the proposed **«Hacé lugar / Make room»** homepage campaign hero (Villa Crespo), zero-JS *El Escalón* interactive cut-study gallery (`assets/images/calle/` WebP scenes, `assets/scss/_street.scss`), and updated bilingual manifesto, with explicit AI-scene disclosures separating the cut study from the six illustrated lookbook pieces (verified with `verify_review.py` and `verify_concepts.py`).
 - [x] Established complete Argentine Spanish (`.es-AR.md`) and English documentation suite parity with bidirectional cross-linking.
 
 ---

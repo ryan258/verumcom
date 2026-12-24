@@ -57,6 +57,7 @@ Este documento registra la implementación y los posibles próximos pasos. Los e
 - [x] Verificación en destinos temporales aislados.
 - [x] Índice GitNexus y consultas de impacto, con sus límites documentados (reindexado el 23 de diciembre de 2026: 662 símbolos, 857 relaciones, 0 flujos de ejecución).
 - [x] Paquete interno de investigación y estrategia para Buenos Aires (`docs/strategy/`), con resumen bilingüe para decidir, propuesta visual *El Escalón*, láminas de comparación a ciegas, escenarios de costos y borradores de campo sin enviar (no implica compromisos externos, muestras, acuerdos ni fecha de lanzamiento).
+- [x] Campaña propuesta **«Hacé lugar / Make room»** implementada en la portada (Villa Crespo), galería interactiva sin JavaScript para el estudio de corte *El Escalón* (escenas WebP en `assets/images/calle/`, estilos en `assets/scss/_street.scss`) y manifiesto bilingüe actualizado, con avisos explícitos de escenas con IA que separan el estudio de corte de las seis piezas ilustradas del lookbook (verificado con `verify_review.py` y `verify_concepts.py`).
 - [x] Suite completa de documentación en español argentino (`.es-AR.md`) y en inglés con enlaces bidireccionales de consulta.
 
 Estos hitos no significan que todo cambio posterior esté validado ni que los verificadores corran automáticamente en CI. Consultá [VERIFICATION.es-AR.md](docs/VERIFICATION.es-AR.md).

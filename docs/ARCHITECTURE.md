@@ -46,7 +46,7 @@ layouts/
 ├── _default/
 │   ├── baseof.html          # Global document frame, <head>, skip link, nav, footer
 │   ├── contact.html         # Unified contact layout with channel verification
-│   ├── manifesto.html       # Manifesto, principles, and team section
+│   ├── manifesto.html       # Manifesto narrative ("Hacé lugar / Make room") followed by #equipo team section
 │   ├── single.html          # Generic single page fallback
 │   └── stockists.html       # Physical stockists directory with empty-state protection
 ├── drops/
@@ -67,7 +67,7 @@ layouts/
 ├── veritas/
 │   ├── list.html            # Editorial archive (interviews with Lucía Ferreyra & Tomás Varela)
 │   └── single.html          # 3-chapter interview view with linked garment references
-├── index.html               # Garment-first homepage with current series highlights
+├── index.html               # Campaign street hero, zero-JS El Escalón cut study, lookbook, drops, and En proceso
 └── robots.txt               # Search engine crawl directives
 ```
 
@@ -84,9 +84,10 @@ Hugo Pipes processes CSS, JavaScript and image resources. CSS and JavaScript rec
 ```
 
 ### Media Pipeline
-- High-resolution garment plates and studio concepts are stored in `assets/images/`.
+- High-resolution garment plates and studio concepts are stored in `assets/images/collaborations/`.
 - Raster studio images are resized to 640px and 1280px WebP variants. Native SVG garment plates are served directly. Social metadata uses a 1200 × 630 JPEG; configured WebP/JPEG quality is `85`. There is no separate JPEG fallback in the collaboration image partial.
-- The shared image partial emits `alt`, `width` and `height`, defaults to `loading="lazy"`, and accepts `loading="eager"`. It does not currently emit `fetchpriority`. Dimensions help reserve space; they do not prove absence of layout shift.
+- The shared image partial (`collaboration-image.html`) emits `alt`, `width` and `height`, defaults to `loading="lazy"`, and accepts `loading="eager"`. It does not currently emit `fetchpriority`. Dimensions help reserve space; they do not prove absence of layout shift.
+- Campaign street-study scenes (AI-generated WebP files: `01-chacarita.webp` through `04-parque-centenario.webp`) live in `assets/images/calle/` and are processed directly via Hugo Pipes in `layouts/index.html`: the Villa Crespo hero is resized to an `800w` WebP variant alongside the full asset with `fetchpriority="high"`, and the three *El Escalón* study views are resized to `560w` WebP variants with `loading="lazy"`.
 
 ### Social Share Cards
 - Individual 1200 × 630 cards for all 6 garments reside under `assets/images/social/`.
@@ -105,7 +106,8 @@ The styling system is partitioned into modular SCSS files under `assets/scss/`:
 | `_typography.scss` | Display headers (Anton), body sans font stack, monospace metadata (Space Mono), line heights, letter spacing. |
 | `_nav.scss` | Header layout, mobile sheet navigation, language switcher, desktop inline links. |
 | `_editorial.scss` | Editorial surfaces, shared controls, responsive behaviour, manifesto reading styles and forced colours. |
-| `_collaborations.scss`| Series grids, collections, garment details, interviews, homepage and team/contact presentation. |
+| `_collaborations.scss`| Series grids, collections, lookbook, garment details, interviews, and team/contact presentation. |
+| `_street.scss` | Full-bleed campaign hero (`.street`, stepped-hem accent repeating *El Escalón*'s shoulder line), zero-JS radio-tabbed cut-study gallery (`.cut`), homepage team link, and manifesto lead/link reading styles. |
 | `_components.scss` | Shared buttons, cards and base manifesto styles. |
 | `_forms.scss` | Antispam-protected contact forms, form inputs, button focus states, empty state banners. |
 | `_glitch.scss` | Subtle branding glitch accents, hover transforms, micro-interactions. |
@@ -115,7 +117,7 @@ The styling system is partitioned into modular SCSS files under `assets/scss/`:
 ## 6. Progressive Enhancement & Accessibility
 
 1. **Zero-JS Core:**
-   - Core content and navigation are intended to remain usable with JavaScript disabled. This does not establish full accessibility conformance.
+   - Core content, navigation, and the homepage *El Escalón* cut-study switcher (`<fieldset class="cut__gallery">` driven by native radio inputs and CSS) are intended to remain usable with JavaScript disabled. This does not establish full accessibility conformance.
    - Mobile navigation defaults to an accessible document-flow list if JS fails to execute.
 
 2. **Keyboard & Focus Management:**

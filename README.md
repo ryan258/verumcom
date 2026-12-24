@@ -2,9 +2,11 @@
 
 **Español (Argentina)** · [Índice de documentación](docs/README.es-AR.md)
 
-Sitio bilingüe de una marca de indumentaria independiente en desarrollo en Buenos Aires. Español en `/`, inglés en `/en/`. Hugo Extended, SCSS y JavaScript mínimo; sin carrito ni pagos.
+Sitio bilingüe en desarrollo para una marca de indumentaria independiente de Buenos Aires. Español en `/`, inglés en `/en/`. Hugo Extended, SCSS y JavaScript mínimo; sin carrito ni pagos.
 
 La serie actual usa contenido provisional: dos artistas ficticios, seis prendas conceptuales y dos entrevistas imaginadas. Es una demostración de la dirección y de la estructura editorial, no un anuncio de colaboraciones reales ni de productos disponibles. La dirección actual es «Ideas que se llevan / Ideas you can wear». Las biografías, imágenes y especificaciones reales se incorporan cuando estén aprobadas.
+
+**Hacé lugar / Make room** es la campaña propuesta para la portada y el manifiesto. El gesto de correr la mochila para que alguien se siente da sentido a la costura de [El Escalón](docs/strategy/SIGNATURE.es-AR.md). La persona que usa la prenda también puede cambiar el diseño. Las [cuatro escenas con IA](docs/strategy/el-escalon/README.md) ilustran un estudio aparte de las seis prendas. No son fotos de producción. Para editar la campaña, usá `content/es/_index.md` y `content/en/_index.md`, los dos manifiestos y los textos de `i18n/`. Las imágenes WebP están en `assets/images/calle/`.
 
 ## Desarrollo
 
@@ -16,12 +18,12 @@ hugo server -D
 
 ## Experiencia actual
 
-- **Inicio:** ilustraciones de prendas de la serie actual, las seis piezas, colecciones y En proceso. Ya no usa la campera de campaña ajena al catálogo.
+- **Inicio:** Villa Crespo, tres vistas de El Escalón seleccionables por teclado o toque, las seis piezas ilustradas, colecciones y En proceso.
 - **Lookbook:** acceso directo a seis prendas, sin filtros ni paso obligatorio por un artista.
 - **Drops:** dos colecciones con contexto, paleta, prendas e historia.
 - **Prenda:** vistas frontal/posterior, detalles propuestos, entrevista relacionada y piezas compañeras.
 - **En proceso / In process:** conversaciones ficticias, relacionadas con decisiones de diseño.
-- **Manifiesto:** principios y sección `#equipo`, preparada para la historia y los perfiles reales.
+- **Manifiesto:** escena de feria, segunda prueba de la prenda y sección `#equipo`, preparada para la historia y los perfiles reales.
 - **Contacto:** un canal principal confirmado o un estado pendiente explícito. No se publican horarios de taller provisionales.
 
 ## Universo y carga guiada
@@ -79,10 +81,13 @@ Abrir `http://127.0.0.1:8766/`. Revisar a 1440, 390 y 320 px: portada → prenda
 
 ## Archivos principales
 
-- `layouts/index.html`, `layouts/lookbook/`, `layouts/drops/`: recorrido de prendas y colecciones.
+- `layouts/index.html`, `layouts/lookbook/`, `layouts/drops/`: portada de campaña, estudio *El Escalón*, lookbook y colecciones.
+- `layouts/_default/manifesto.html`: manifiesto «Hacé lugar / Make room» y sección `#equipo`.
 - `layouts/partials/contact-channel.html`, `follow-project.html`: resolución y presentación del canal principal.
 - `layouts/partials/brand-story.html`: historia y perfiles aprobados del equipo.
-- `assets/scss/_collaborations.scss`: colecciones, portada, cuadrícula y acciones.
+- `assets/scss/_street.scss`: portada callejera, galería de *El Escalón* sin JavaScript y lectura del manifiesto.
+- `assets/scss/_collaborations.scss`: colecciones, lookbook, cuadrícula de prendas, entrevistas y equipo/contacto.
+- `assets/images/calle/`: cuatro escenas WebP de estudio generadas con IA (`01-chacarita` a `04-parque-centenario`).
 - `assets/js/main.js`: menú progresivo; los enlaces siguen disponibles sin JavaScript.
 - `assets/images/social/`: seis tarjetas PNG de 1200 × 630; Hugo publica JPG con metadata localizada.
 

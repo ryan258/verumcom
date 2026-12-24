@@ -60,7 +60,7 @@ python3 scripts/verify_review.py "$PREVIEW_DIR"
 # Keep PREVIEW_DIR available for the browser review below.
 ```
 
-Recorded October 3 result (link counts can change with content; this is not a new run):
+Recorded result (most recently verified 24 December 2026; link counts can change with content):
 ```
 PASS: 28 rendered pages; 20 localized content items; 720 local links; bilingual relationships, interview anchors, images, disclosures and retired-route cleanup verified.
 PASS: garment-first home/lookbook, collection navigation, founder route, six share images, and contact state in both languages.
@@ -84,6 +84,7 @@ Navigate to `http://127.0.0.1:8766/` and audit against the following matrix:
 | **Skip Link** | `#main-content` | Press `Tab` upon initial page load; confirm skip link appears and focuses main container. |
 | **Mobile Navigation** | `<button class="site-header__toggle">` | Open menu on mobile viewport, verify ARIA attributes update (`aria-expanded`), press `Escape` to close. |
 | **Focus Indication** | `:focus-visible` | Keyboard tab through all buttons and links; ensure high-contrast outline is clearly visible. |
+| **Cut-Study Gallery** | `<fieldset class="cut__gallery">` | Tab into the *El Escalón* radio switcher, cycle the three views with arrow keys and touch/click, and confirm visible focus and image swaps without JavaScript. |
 | **High Contrast Mode** | `forced-colors: active` | Emulate forced colors; ensure borders, focus outlines, and buttons remain distinct. |
 | **Language Switcher** | `es` ↔ `en` | Switch language on individual garment and collection pages; confirm exact route correspondence. |
 

@@ -1,6 +1,6 @@
 # VERUM — Documentación en español argentino
 
-**Idioma:** español de Argentina (`es-AR`). **Revisión de traducciones:** 3 de octubre de 2026. **Actualización:** 23 de diciembre de 2026.
+**Idioma:** español de Argentina (`es-AR`). **Revisión de traducciones:** 3 de octubre de 2026. **Actualización:** 24 de diciembre de 2026.
 
 Este índice reúne la documentación del proyecto para leer y trabajar en español argentino. Se usa voseo natural y vocabulario local —remera, buzo, calce, talles— sin agregar jerga artificial. Las claves técnicas, rutas, comandos y nombres propios se conservan. Las traducciones están junto a sus originales con el sufijo `.es-AR.md`.
 
